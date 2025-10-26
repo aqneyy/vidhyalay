@@ -1,0 +1,33 @@
+### Workspace-level ignores
+
+# Node modules
+node_modules/
+
+# Client (Next.js) build output
+client/.next/
+client/out/
+
+# Server
+server/node_modules/
+
+# Environment files (credentials)
+*.env
+*.env.local
+*.env.*.local
+server/.env
+client/.env
+
+# Logs
+logs/
+*.log
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lockfiles (optional to ignore at top-level if you manage per-package)
+package-lock.json
+pnpm-lock.yaml
+yarn.lock

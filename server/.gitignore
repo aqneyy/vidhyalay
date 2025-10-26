@@ -1,0 +1,21 @@
+# Server .gitignore
+
+# Node modules
+node_modules/
+
+# Environment files (credentials)
+.env
+.env.local
+.env.*.local
+
+# Build / output
+dist/
+
+# Logs
+logs/
+*.log
+
+# Editor/OS
+.vscode/
+.DS_Store
+Thumbs.db
