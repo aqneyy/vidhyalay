@@ -5,6 +5,7 @@ import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoute.js";
 import dashboardRoutes from "./routes/dashboardRoute.js";
 import classRoutes from "./routes/classRoutes.js";
+import examRoutes from "./routes/examRoute.js";
 
 dotenv.config();
 connectDB();
@@ -18,6 +19,7 @@ app.use(cors());
 app.use("/api/auth", authRoutes);
 app.use("/api/dashboard", dashboardRoutes);
 app.use("/api/classes", classRoutes);
+app.use("/api/exams", examRoutes);
 
 app.get("/", (req, res) => {
   res.send("Server running...");
